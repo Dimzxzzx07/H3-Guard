@@ -1,0 +1,23 @@
+{
+  "server": {
+    "port": 443,
+    "host": "0.0.0.0",
+    "certs": {
+      "key": "./certs/privkey.pem",
+      "cert": "./certs/fullchain.pem"
+    }
+  },
+  "auth": {
+    "strategy": "jwt",
+    "secret": "your-super-secret-key-change-this-to-random-string",
+    "header_name": "Authorization"
+  },
+  "rate_limit": {
+    "max_requests": 100,
+    "window_ms": 60000
+  },
+  "backend": {
+    "target": "http://127.0.0.1:8080",
+    "timeout": 5000
+  }
+}
